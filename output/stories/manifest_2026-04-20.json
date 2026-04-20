@@ -1,0 +1,68 @@
+{
+  "episode_date": "2026-04-20",
+  "episode_title": "DataVoice — This Week in Niagara, 2026-04-20",
+  "novelty_score": 0.5,
+  "script_file": "output/stories/episode_2026-04-20.txt",
+  "audio_file": "output/audio/episode_2026-04-20.wav",
+  "chart_files": [
+    "C:\\Users\\pokam\\Desktop\\Good behaviour\\datavoice\\crewai_service\\output\\charts\\chart_01_2026-04-20.png",
+    "C:\\Users\\pokam\\Desktop\\Good behaviour\\datavoice\\crewai_service\\output\\charts\\chart_02_2026-04-20.png"
+  ],
+  "charts": [
+    {
+      "chart_id": "chart_01",
+      "description": "A simple line graph appears titled 'Niagara Median List Price - Feb to Apr 2026'. It shows a peak, a dip, and a partial recovery.",
+      "chart_type": "line",
+      "data_source": "housing",
+      "title": "Niagara Median List Price - Feb to Apr 2026",
+      "x_label": "Week",
+      "y_label": "Median List Price (CAD)",
+      "x_values": [
+        "Feb 23",
+        "Mar 02",
+        "Mar 09",
+        "Mar 16",
+        "Mar 23",
+        "Mar 30",
+        "Apr 06",
+        "Apr 13"
+      ],
+      "series": [
+        {
+          "name": "Median List Price",
+          "values": [
+            658000,
+            661000,
+            655000,
+            649000,
+            643000,
+            638000,
+            645000,
+            649000
+          ]
+        }
+      ]
+    },
+    {
+      "chart_id": "chart_02",
+      "description": "A pie chart appears titled 'Niagara Listings by Type - April 2026'. A large green slice (52%) is labelled 'Detached Homes'. A small orange slice (13%) is labelled 'Condos/Apartments'. The remaining slices are 'Townhouses' and 'Other'.",
+      "chart_type": "pie",
+      "data_source": "housing",
+      "title": "Niagara Listings by Type - April 2026",
+      "labels": [
+        "Detached",
+        "Semi-Detached",
+        "Townhouse",
+        "Condo/Apt"
+      ],
+      "values": [
+        52,
+        18,
+        17,
+        13
+      ]
+    }
+  ],
+  "word_count": 598,
+  "estimated_runtime_seconds": 240
+}

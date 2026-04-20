@@ -1,0 +1,28 @@
+# DataVoice — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── AI / LLM orchestration ──────────────────────────────────────────────────
+crewai[tools]==0.86.0        # CrewAI framework + bundled tool decorators
+langchain-community>=0.2.0   # Ollama LLM wrapper used in agents.py
+ollama>=0.2.0                # Ollama Python client (optional — langchain-community uses its own HTTP)
+
+# ── Optional: OpenAI (only needed for OpenAI TTS audio rendering) ────────────
+openai>=1.30.0
+
+# ── HTTP / Data fetching ────────────────────────────────────────────────────
+requests>=2.32.0             # HTTP client used in tools.py
+urllib3>=2.0.0               # requests dependency (explicit for security)
+
+# ── Text-to-Speech ──────────────────────────────────────────────────────────
+elevenlabs>=1.7.0            # ElevenLabs TTS (optional — requires API key)
+pyttsx3>=2.90                # Offline TTS fallback
+
+# ── Data visualisation ──────────────────────────────────────────────────────
+matplotlib>=3.9.0            # Chart rendering (charts.py)
+numpy>=1.26.0                # Array operations for trend lines
+
+# ── Environment & config ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0         # Load .env file
+
+# ── Scheduling (used by n8n webhook receiver / standalone cron mode) ────────
+schedule>=1.2.2              # Lightweight Python scheduler (optional)
